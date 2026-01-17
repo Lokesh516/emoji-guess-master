@@ -1,0 +1,6 @@
+
+{
+  "name": "Emoji Guess Master",
+  "description": "A high-energy, social emoji word guessing game where one player describes a secret word using only emojis while others race to guess it.",
+  "requestFramePermissions": []
+}
